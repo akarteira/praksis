@@ -1,0 +1,86 @@
+[
+  {
+    "id": "chamada-1765724923942",
+    "professor_id": "prof-1",
+    "turma_id": "turma-1",
+    "turma_nome": "9º Ano A",
+    "data": "2024-12-14",
+    "total_alunos": 3,
+    "presentes": 1,
+    "ausentes": [
+      {
+        "aluno_id": "aluno-1",
+        "nome": "Carlos Eduardo"
+      },
+      {
+        "aluno_id": "aluno-3",
+        "nome": "Pedro Henrique"
+      }
+    ],
+    "timestamp": "2025-12-14T15:08:43.942Z"
+  },
+  {
+    "id": "chamada-1765724937376",
+    "professor_id": "prof-1",
+    "turma_id": "turma-1",
+    "turma_nome": "9º Ano A",
+    "data": "2024-12-10",
+    "total_alunos": 3,
+    "presentes": 2,
+    "ausentes": [
+      {
+        "aluno_id": "aluno-1",
+        "nome": "Carlos Eduardo"
+      }
+    ],
+    "timestamp": "2025-12-14T15:08:57.376Z"
+  },
+  {
+    "id": "chamada-1765724937881",
+    "professor_id": "prof-1",
+    "turma_id": "turma-1",
+    "turma_nome": "9º Ano A",
+    "data": "2024-12-11",
+    "total_alunos": 3,
+    "presentes": 2,
+    "ausentes": [
+      {
+        "aluno_id": "aluno-1",
+        "nome": "Carlos Eduardo"
+      }
+    ],
+    "timestamp": "2025-12-14T15:08:57.881Z"
+  },
+  {
+    "id": "chamada-1765724938478",
+    "professor_id": "prof-1",
+    "turma_id": "turma-1",
+    "turma_nome": "9º Ano A",
+    "data": "2024-12-12",
+    "total_alunos": 3,
+    "presentes": 2,
+    "ausentes": [
+      {
+        "aluno_id": "aluno-1",
+        "nome": "Carlos Eduardo"
+      }
+    ],
+    "timestamp": "2025-12-14T15:08:58.478Z"
+  },
+  {
+    "id": "chamada-1765725024840",
+    "professor_id": "prof-1",
+    "turma_id": "turma-1",
+    "turma_nome": "9º Ano A",
+    "data": "2024-12-14",
+    "total_alunos": 3,
+    "presentes": 2,
+    "ausentes": [
+      {
+        "aluno_id": "aluno-1",
+        "nome": "Carlos Eduardo"
+      }
+    ],
+    "timestamp": "2025-12-14T15:10:24.840Z"
+  }
+]

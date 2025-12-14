@@ -1,0 +1,113 @@
+[
+  {
+    "id": "turma-1",
+    "nome": "9º Ano A",
+    "ano": "9º",
+    "turno": "Manhã",
+    "professor_id": "prof-1",
+    "disciplina": "Matemática",
+    "escola_id": "escola-1",
+    "alunos": [
+      {
+        "id": "aluno-1",
+        "nome": "Carlos Eduardo",
+        "matricula": "2024001",
+        "responsavel": "Rita Eduardo",
+        "telefone": "(11) 98765-4321"
+      },
+      {
+        "id": "aluno-2",
+        "nome": "Fernanda Lima",
+        "matricula": "2024002",
+        "responsavel": "José Lima",
+        "telefone": "(11) 98765-4322"
+      },
+      {
+        "id": "aluno-3",
+        "nome": "Pedro Henrique",
+        "matricula": "2024003",
+        "responsavel": "Maria Henrique",
+        "telefone": "(11) 98765-4323"
+      }
+    ],
+    "total_alunos": 3
+  },
+  {
+    "id": "turma-2",
+    "nome": "8º Ano B",
+    "ano": "8º",
+    "turno": "Tarde",
+    "professor_id": "prof-1",
+    "disciplina": "Física",
+    "escola_id": "escola-1",
+    "alunos": [
+      {
+        "id": "aluno-4",
+        "nome": "Juliana Souza",
+        "matricula": "2024004",
+        "responsavel": "Ana Souza",
+        "telefone": "(11) 98765-4324"
+      },
+      {
+        "id": "aluno-5",
+        "nome": "Rafael Costa",
+        "matricula": "2024005",
+        "responsavel": "Paulo Costa",
+        "telefone": "(11) 98765-4325"
+      }
+    ],
+    "total_alunos": 2
+  },
+  {
+    "id": "turma-3",
+    "nome": "7º Ano A",
+    "ano": "7º",
+    "turno": "Manhã",
+    "professor_id": "prof-2",
+    "disciplina": "Português",
+    "escola_id": "escola-1",
+    "alunos": [
+      {
+        "id": "aluno-6",
+        "nome": "Lucas Martins",
+        "matricula": "2024006",
+        "responsavel": "Sandra Martins",
+        "telefone": "(11) 98765-4326"
+      },
+      {
+        "id": "aluno-7",
+        "nome": "Beatriz Alves",
+        "matricula": "2024007",
+        "responsavel": "Roberto Alves",
+        "telefone": "(11) 98765-4327"
+      },
+      {
+        "id": "aluno-8",
+        "nome": "Gabriel Santos",
+        "matricula": "2024008",
+        "responsavel": "Lucia Santos",
+        "telefone": "(11) 98765-4328"
+      }
+    ],
+    "total_alunos": 3
+  },
+  {
+    "id": "turma-4",
+    "nome": "9º Ano C",
+    "ano": "9º",
+    "turno": "Tarde",
+    "professor_id": "prof-2",
+    "disciplina": "Literatura",
+    "escola_id": "escola-1",
+    "alunos": [
+      {
+        "id": "aluno-9",
+        "nome": "Amanda Oliveira",
+        "matricula": "2024009",
+        "responsavel": "Carlos Oliveira",
+        "telefone": "(11) 98765-4329"
+      }
+    ],
+    "total_alunos": 1
+  }
+]

@@ -1,0 +1,54 @@
+[
+  {
+    "id": "escola-1",
+    "nome": "Escola Municipal Dom Pedro II",
+    "tipo": "publico",
+    "rede": "SME São Paulo - Zona Sul",
+    "endereco": "Rua das Flores, 123 - Centro",
+    "total_alunos": 450,
+    "total_turmas": 18,
+    "coordenadas": {
+      "lat": -23.5505,
+      "lng": -46.6333
+    }
+  },
+  {
+    "id": "escola-2",
+    "nome": "Colégio Particular São José",
+    "tipo": "privado",
+    "rede": null,
+    "endereco": "Av. Paulista, 1000",
+    "total_alunos": 320,
+    "total_turmas": 12,
+    "coordenadas": {
+      "lat": -23.5629,
+      "lng": -46.6544
+    }
+  },
+  {
+    "id": "escola-3",
+    "nome": "Escola Municipal Santos Dumont",
+    "tipo": "publico",
+    "rede": "SME São Paulo - Zona Sul",
+    "endereco": "Rua do Comércio, 456",
+    "total_alunos": 380,
+    "total_turmas": 15,
+    "coordenadas": {
+      "lat": -23.5489,
+      "lng": -46.6388
+    }
+  },
+  {
+    "id": "escola-4",
+    "nome": "Escola Municipal Maria Quitéria",
+    "tipo": "publico",
+    "rede": "SME São Paulo - Zona Sul",
+    "endereco": "Rua São João, 789",
+    "total_alunos": 520,
+    "total_turmas": 20,
+    "coordenadas": {
+      "lat": -23.5558,
+      "lng": -46.6396
+    }
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "obs-1765725024851",
+    "professor_id": "prof-1",
+    "professor_nome": "Professor",
+    "turma_id": "turma-1",
+    "turma_nome": "9º Ano A",
+    "aluno_id": "aluno-2",
+    "aluno_nome": "Fernanda Lima",
+    "texto": "Ótima participação",
+    "tags": [
+      "participativo"
+    ],
+    "data": "2025-12-14",
+    "timestamp": "2025-12-14T15:10:24.851Z"
+  }
+]

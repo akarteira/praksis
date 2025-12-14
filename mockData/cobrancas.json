@@ -1,0 +1,17 @@
+[
+  {
+    "id": "cobranca-1765725024878-aluno-10",
+    "diretor_id": "diretor-1",
+    "escola_id": "escola-2",
+    "aluno_id": "aluno-10",
+    "aluno_nome": "João Pedro Silva",
+    "responsavel": "Maria Silva",
+    "telefone": "(11) 91234-5678",
+    "valor_devido": 1700,
+    "meses_atrasados": 2,
+    "tipo": "email",
+    "mensagem": "Prezado(a) Maria Silva, identificamos pendência de 2 mensalidade(s) no valor total de R$ 1700.00. Entre em contato para regularização.",
+    "data_envio": "2025-12-14T15:10:24.878Z",
+    "status": "enviado"
+  }
+]

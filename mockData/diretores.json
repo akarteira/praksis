@@ -1,0 +1,10 @@
+[
+  {
+    "id": "diretor-1",
+    "nome": "Sandra Oliveira",
+    "email": "sandra.oliveira@saojose.edu.br",
+    "escola_id": "escola-2",
+    "escola_nome": "Colégio Particular São José",
+    "tipo": "privado"
+  }
+]
