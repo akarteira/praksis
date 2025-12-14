@@ -1,0 +1,26 @@
+[
+  {
+    "id": "prof-1",
+    "nome": "Maria Silva",
+    "email": "maria.silva@praksis.edu.br",
+    "escola_id": "escola-1",
+    "escola_nome": "Escola Municipal Dom Pedro II",
+    "disciplinas": ["Matemática", "Física"]
+  },
+  {
+    "id": "prof-2",
+    "nome": "João Santos",
+    "email": "joao.santos@praksis.edu.br",
+    "escola_id": "escola-1",
+    "escola_nome": "Escola Municipal Dom Pedro II",
+    "disciplinas": ["Português", "Literatura"]
+  },
+  {
+    "id": "prof-3",
+    "nome": "Ana Costa",
+    "email": "ana.costa@praksis.edu.br",
+    "escola_id": "escola-2",
+    "escola_nome": "Colégio Particular São José",
+    "disciplinas": ["História", "Geografia"]
+  }
+]

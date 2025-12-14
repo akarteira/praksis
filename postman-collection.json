@@ -1,0 +1,228 @@
+{
+  "info": {
+    "name": "praKsis Backend API",
+    "description": "Collection completa da API do sistema educacional praKsis",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:3000",
+      "type": "string"
+    }
+  ],
+  "item": [
+    {
+      "name": "Professor",
+      "item": [
+        {
+          "name": "Listar Turmas",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/professor/prof-1/turmas",
+              "host": ["{{baseUrl}}"],
+              "path": ["professor", "prof-1", "turmas"]
+            }
+          }
+        },
+        {
+          "name": "Registrar Chamada",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"turma_id\": \"turma-1\",\n  \"data\": \"2024-12-14\",\n  \"ausentes\": [\"aluno-1\", \"aluno-3\"]\n}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/professor/prof-1/chamada",
+              "host": ["{{baseUrl}}"],
+              "path": ["professor", "prof-1", "chamada"]
+            }
+          }
+        },
+        {
+          "name": "Registrar Nota",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"turma_id\": \"turma-1\",\n  \"aluno_id\": \"aluno-1\",\n  \"avaliacao\": \"Prova Bimestral\",\n  \"nota\": 8.5,\n  \"peso\": 2,\n  \"data\": \"2024-12-14\"\n}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/professor/prof-1/nota",
+              "host": ["{{baseUrl}}"],
+              "path": ["professor", "prof-1", "nota"]
+            }
+          }
+        },
+        {
+          "name": "Registrar Observação",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"turma_id\": \"turma-1\",\n  \"aluno_id\": \"aluno-2\",\n  \"texto\": \"Aluno demonstrou grande interesse na atividade\",\n  \"tags\": [\"participativo\", \"interessado\"],\n  \"data\": \"2024-12-14\"\n}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/professor/prof-1/observacao",
+              "host": ["{{baseUrl}}"],
+              "path": ["professor", "prof-1", "observacao"]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Coordenador",
+      "item": [
+        {
+          "name": "Listar Professores",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/coordenador/coord-1/professores",
+              "host": ["{{baseUrl}}"],
+              "path": ["coordenador", "coord-1", "professores"]
+            }
+          }
+        },
+        {
+          "name": "Listar Alertas",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/coordenador/coord-1/alertas",
+              "host": ["{{baseUrl}}"],
+              "path": ["coordenador", "coord-1", "alertas"]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Diretor",
+      "item": [
+        {
+          "name": "Resumo Financeiro",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/diretor/diretor-1/financeiro",
+              "host": ["{{baseUrl}}"],
+              "path": ["diretor", "diretor-1", "financeiro"]
+            }
+          }
+        },
+        {
+          "name": "Análise de Churn",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/diretor/diretor-1/churn",
+              "host": ["{{baseUrl}}"],
+              "path": ["diretor", "diretor-1", "churn"]
+            }
+          }
+        },
+        {
+          "name": "Enviar Cobrança",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"aluno_ids\": [\"aluno-10\", \"aluno-11\"],\n  \"tipo\": \"whatsapp\",\n  \"mensagem\": \"Prezado responsável, identificamos pendência financeira. Entre em contato.\"\n}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/diretor/diretor-1/cobranca",
+              "host": ["{{baseUrl}}"],
+              "path": ["diretor", "diretor-1", "cobranca"]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Rede / SME",
+      "item": [
+        {
+          "name": "Mapa de Faltas",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/rede/faltas",
+              "host": ["{{baseUrl}}"],
+              "path": ["rede", "faltas"]
+            }
+          }
+        },
+        {
+          "name": "Consumo de Merenda",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/rede/merenda",
+              "host": ["{{baseUrl}}"],
+              "path": ["rede", "merenda"]
+            }
+          }
+        },
+        {
+          "name": "Vagas Ociosas",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/rede/vagas",
+              "host": ["{{baseUrl}}"],
+              "path": ["rede", "vagas"]
+            }
+          }
+        },
+        {
+          "name": "Busca Ativa",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/rede/busca-ativa",
+              "host": ["{{baseUrl}}"],
+              "path": ["rede", "busca-ativa"]
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

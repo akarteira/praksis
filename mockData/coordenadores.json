@@ -1,0 +1,16 @@
+[
+  {
+    "id": "coord-1",
+    "nome": "Lucia Fernandes",
+    "email": "lucia.fernandes@praksis.edu.br",
+    "escola_id": "escola-1",
+    "escola_nome": "Escola Municipal Dom Pedro II"
+  },
+  {
+    "id": "coord-2",
+    "nome": "Roberto Almeida",
+    "email": "roberto.almeida@praksis.edu.br",
+    "escola_id": "escola-2",
+    "escola_nome": "Colégio Particular São José"
+  }
+]

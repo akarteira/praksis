@@ -1,0 +1,29 @@
+[
+  {
+    "escola_id": "escola-1",
+    "escola_nome": "Escola Municipal Dom Pedro II",
+    "data": "2024-12-13",
+    "total_refeicoes": 420,
+    "custo_por_refeicao": 4.50,
+    "custo_total": 1890.00,
+    "tipo_cardapio": "arroz, feijão, frango, salada"
+  },
+  {
+    "escola_id": "escola-3",
+    "escola_nome": "Escola Municipal Santos Dumont",
+    "data": "2024-12-13",
+    "total_refeicoes": 355,
+    "custo_por_refeicao": 4.50,
+    "custo_total": 1597.50,
+    "tipo_cardapio": "macarrão, carne moída, legumes"
+  },
+  {
+    "escola_id": "escola-4",
+    "escola_nome": "Escola Municipal Maria Quitéria",
+    "data": "2024-12-13",
+    "total_refeicoes": 498,
+    "custo_por_refeicao": 4.50,
+    "custo_total": 2241.00,
+    "tipo_cardapio": "arroz, feijão, peixe, verduras"
+  }
+]

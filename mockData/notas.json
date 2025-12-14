@@ -1,0 +1,16 @@
+[
+  {
+    "id": "nota-1765725024846",
+    "professor_id": "prof-1",
+    "turma_id": "turma-1",
+    "turma_nome": "9º Ano A",
+    "disciplina": "Matemática",
+    "aluno_id": "aluno-2",
+    "aluno_nome": "Fernanda Lima",
+    "avaliacao": "Teste",
+    "nota": 9,
+    "peso": 1,
+    "data": "2025-12-14",
+    "timestamp": "2025-12-14T15:10:24.846Z"
+  }
+]

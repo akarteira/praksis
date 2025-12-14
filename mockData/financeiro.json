@@ -1,0 +1,44 @@
+[
+  {
+    "escola_id": "escola-2",
+    "aluno_id": "aluno-10",
+    "aluno_nome": "João Pedro Silva",
+    "matricula": "2024010",
+    "responsavel": "Maria Silva",
+    "telefone": "(11) 91234-5678",
+    "mensalidade": 850.00,
+    "vencimento": "10",
+    "meses_atrasados": 2,
+    "valor_devido": 1700.00,
+    "ultimo_pagamento": "2024-08-15",
+    "status": "inadimplente"
+  },
+  {
+    "escola_id": "escola-2",
+    "aluno_id": "aluno-11",
+    "aluno_nome": "Ana Carolina Souza",
+    "matricula": "2024011",
+    "responsavel": "Pedro Souza",
+    "telefone": "(11) 92345-6789",
+    "mensalidade": 850.00,
+    "vencimento": "10",
+    "meses_atrasados": 1,
+    "valor_devido": 850.00,
+    "ultimo_pagamento": "2024-09-10",
+    "status": "inadimplente"
+  },
+  {
+    "escola_id": "escola-2",
+    "aluno_id": "aluno-12",
+    "aluno_nome": "Ricardo Fernandes",
+    "matricula": "2024012",
+    "responsavel": "Lucia Fernandes",
+    "telefone": "(11) 93456-7890",
+    "mensalidade": 950.00,
+    "vencimento": "05",
+    "meses_atrasados": 0,
+    "valor_devido": 0,
+    "ultimo_pagamento": "2024-11-05",
+    "status": "em_dia"
+  }
+]
